@@ -1,0 +1,6 @@
+{
+  "name": "NOIR Studio",
+  "description": "منصة إنتاج الإعلانات الحركية التفاعلية: ارفع صورة منتجك، اختر عالماً بصرياً حياً، ركّب سيناريو من عدة مشاهد، وتحكم في التفاعل والمؤثرات السينمائية مباشرة في المتصفح.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

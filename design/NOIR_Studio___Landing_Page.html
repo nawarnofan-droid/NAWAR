@@ -1,0 +1,929 @@
+<!DOCTYPE html><html lang="ar" dir="rtl" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOIR Studio — منصة إنتاج الإعلانات الحركية التفاعلية</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="deb63e2d0ac15a82===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-gold': '#38BDF8',
+        'success': '#4ADE80',
+        'warning': '#FBBF24',
+        'light-primary': '#00668A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#38BDF8',
+        'light-on-primary-container': '#004965',
+        'light-secondary': '#3B6379',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#BDE5FF',
+        'light-on-secondary-container': '#40677E',
+        'light-tertiary': '#855300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F1A02B',
+        'light-on-tertiary-container': '#613B00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5FAFF',
+        'light-on-background': '#171C20',
+        'light-surface': '#F5FAFF',
+        'light-surface-dim': '#D6DBDF',
+        'light-surface-bright': '#F5FAFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4F9',
+        'light-surface-container': '#EAEEF3',
+        'light-surface-container-high': '#E4E9EE',
+        'light-surface-container-highest': '#DEE3E8',
+        'light-on-surface': '#171C20',
+        'light-surface-variant': '#D9E4ED',
+        'light-on-surface-variant': '#3E484F',
+        'light-outline': '#6E7980',
+        'light-outline-variant': '#BDC8D1',
+        'dark-primary': '#8ED5FF',
+        'dark-on-primary': '#00354A',
+        'dark-primary-container': '#38BDF8',
+        'dark-on-primary-container': '#004965',
+        'dark-secondary': '#A4CCE6',
+        'dark-on-secondary': '#023449',
+        'dark-secondary-container': '#214B61',
+        'dark-on-secondary-container': '#92BAD4',
+        'dark-tertiary': '#FFC176',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#F1A02B',
+        'dark-on-tertiary-container': '#613B00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1418',
+        'dark-on-background': '#DEE3E8',
+        'dark-surface': '#0F1418',
+        'dark-surface-dim': '#0F1418',
+        'dark-surface-bright': '#343A3E',
+        'dark-surface-container-lowest': '#0A0F12',
+        'dark-surface-container-low': '#171C20',
+        'dark-surface-container': '#1B2024',
+        'dark-surface-container-high': '#252B2E',
+        'dark-surface-container-highest': '#303539',
+        'dark-on-surface': '#DEE3E8',
+        'dark-surface-variant': '#3E484F',
+        'dark-on-surface-variant': '#BDC8D1',
+        'dark-outline': '#87929A',
+        'dark-outline-variant': '#3E484F',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'panel-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'panel-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'panel-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-background text-dark-on-background font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+  <div class="min-h-screen flex flex-col bg-dark-background">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-30 bg-dark-surface-container-low border-b border-dark-outline-variant px-gutter-xl py-gutter-md">
+      <div class="max-w-6xl mx-auto flex items-center justify-between gap-gutter-lg">
+        <a href="#" class="flex items-center gap-gutter-md">
+          <div class="w-9 h-9 rounded bg-dark-primary text-dark-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">movie_filter</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface tracking-wide">NOIR STUDIO</span>
+            <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-dark-surface-container-high border border-dark-outline-variant font-label text-label-sm text-dark-primary">2.0</span>
+          </div>
+        </a>
+
+        <nav aria-label="التنقل الرئيسي" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#engines" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">المحركات</a>
+          <a href="#studio-video" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">فيديو الشرح</a>
+          <a href="#worlds" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">العوالم</a>
+          <a href="#pricing" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">الأسعار</a>
+          <a href="../noir-campaign-detail/NoirCampaignDetail.html" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change">نموذج حملة</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <a id="landing-studio-cta-nav" href="../noir-motion-studio/NoirMotionStudio.html?world=noir" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-accent-gold transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">افتح الاستوديو</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_back</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section with Live Interactive Stage Preview -->
+      <section class="px-gutter-xl py-section border-b border-dark-outline-variant">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-section items-center">
+          <!-- Hero Copy -->
+          <div class="flex flex-col gap-gutter-xl items-start">
+            <div class="flex flex-col gap-gutter-md">
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-dark-on-surface text-balance">
+                حوّل صورة أي منتج إلى إعلان متحرك تفاعلي في دقائق
+              </h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant max-w-prose text-pretty">
+                منصة إنتاج إعلانات حركية متكاملة: ارفع صورة منتجك، اختر عالماً بصرياً حياً، ركّب سيناريو من عدة مشاهد، وتحكم في تفاعل الكاميرا والماوس والمؤثرات السينمائية مباشرة في المتصفح.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <a id="landing-studio-cta-hero" href="../noir-motion-studio/NoirMotionStudio.html?world=noir" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-accent-gold transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">play_circle</span>
+                <span data-design-text-token="label-lg">ابدأ في الاستوديو الآن</span>
+              </a>
+
+              <a href="#engines" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-lg hover:bg-dark-surface-bright transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-lg text-dark-primary" aria-hidden="true">explore</span>
+                <span data-design-text-token="label-lg">استكشف المحركات</span>
+              </a>
+            </div>
+
+            <!-- Interactive World Switcher for Hero Demo -->
+            <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-dark-outline-variant w-full">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">جرّب تبديل العالم البصري وحرّك الماوس فوق العرض:</span>
+              <div class="flex flex-wrap items-center gap-gutter-sm" id="hero-world-tabs">
+                <button type="button" data-hero-world="noir" class="hero-world-btn px-gutter-md py-gutter-xs rounded bg-dark-surface-container-high border border-dark-primary text-dark-primary font-label text-label-sm">ذهب نوار</button>
+                <button type="button" data-hero-world="ice" class="hero-world-btn px-gutter-md py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm">جليد قطبي</button>
+                <button type="button" data-hero-world="neon" class="hero-world-btn px-gutter-md py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm">نيون سايبر</button>
+                <button type="button" data-hero-world="rose" class="hero-world-btn px-gutter-md py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm">مخمل مرجاني</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Live Interactive Hero Canvas -->
+          <div class="flex flex-col gap-gutter-sm items-center">
+            <div class="w-full max-w-md rounded-lg overflow-hidden border border-dark-outline-variant bg-dark-surface-container-lowest">
+              <canvas id="hero-canvas" width="900" height="1050" class="w-full h-auto block cursor-crosshair" aria-label="عرض حي تفاعلي للمنتج"></canvas>
+            </div>
+            <div class="w-full max-w-md flex items-center justify-between px-gutter-xs">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">معاينة حية من محرك NOIR</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-primary tabular-nums" dir="ltr">INTERACTIVE · 60 FPS</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6 Core Studio Engines -->
+      <section id="engines" class="px-gutter-xl py-section bg-dark-surface-container-low border-b border-dark-outline-variant">
+        <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-on-surface">ستة محركات حقيقية داخل استوديو واحد</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">كل أداة في NOIR مصممة لتعمل فعلياً وتمنحك تحكماً كاملاً في الحركة، الخلفية، والتفاعل.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Engine 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="w-10 h-10 rounded bg-dark-surface-container-high border border-dark-outline-variant flex items-center justify-center text-dark-primary">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">animation</span>
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Motion Engine · محرك الحركة</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">منحنيات تسارع احترافية (Cubic, Quart, Spring) ومسارات دخول وطفو مخصصة للمنتج والنصوص.</p>
+              </header>
+            </article>
+
+            <!-- Engine 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="w-10 h-10 rounded bg-dark-surface-container-high border border-dark-outline-variant flex items-center justify-center text-dark-primary">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">layers</span>
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Background Lab · مختبر الخلفيات</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">خلفيات حية متعددة الطبقات: هالات ضوئية حجمية، شبكة أفق ثلاثية الأبعاد، وجزيئات متحركة.</p>
+              </header>
+            </article>
+
+            <!-- Engine 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="w-10 h-10 rounded bg-dark-surface-container-high border border-dark-outline-variant flex items-center justify-center text-dark-primary">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">view_carousel</span>
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Scene Builder · تركيب السيناريو</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">خط زمني لتركيب إعلان كامل من عدة مشاهد متتابعة مع التحكم في مدة كل مشهد وانتقالاته.</p>
+              </header>
+            </article>
+
+            <!-- Engine 4 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="w-10 h-10 rounded bg-dark-surface-container-high border border-dark-outline-variant flex items-center justify-center text-dark-primary">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">touch_app</span>
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Interaction Lab · مختبر التفاعل</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">استجابة فورية لحركة الماوس بإمالة المنتج وبقعة ضوء ديناميكية وموجات تفاعلية عند النقر.</p>
+              </header>
+            </article>
+
+            <!-- Engine 5 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="w-10 h-10 rounded bg-dark-surface-container-high border border-dark-outline-variant flex items-center justify-center text-dark-primary">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">auto_awesome</span>
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Creative Effects · المؤثرات الإبداعية</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">لمسات بصرية سينمائية تشمل التوهج (Bloom)، تعتيم الحواف (Vignette)، والومضات الضوئية العابرة.</p>
+              </header>
+            </article>
+
+            <!-- Engine 6 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="w-10 h-10 rounded bg-dark-surface-container-high border border-dark-outline-variant flex items-center justify-center text-dark-primary">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">inventory_2</span>
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Universal Products · أي منتج</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">مفتوحة لجميع المنتجات: ساعات، إلكترونيات، عطور، مستحضرات عناية، أو أي صورة ترفعها من جهازك.</p>
+              </header>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Studio Walkthrough Video Showcase -->
+      <section id="studio-video" class="px-gutter-xl py-section border-b border-dark-outline-variant">
+        <div class="max-w-5xl mx-auto flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">عرض فيديو تفاعلي · 16 ثانية</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-on-surface">شاهد كيف يعمل الاستوديو من الداخل</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">جولة مرئية تشرح رفع المنتج، بناء الهوية واللوغو، تركيب الخط الزمني، والتفاعل الحي.</p>
+            </div>
+            <a href="../noir-motion-studio/NoirMotionStudio.html?world=noir" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-primary font-label text-label-lg hover:border-dark-primary transition-colors duration-state-change shrink-0">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">open_in_new</span>
+              <span data-design-text-token="label-lg">جرّب الخطوات مباشرة</span>
+            </a>
+          </div>
+
+          <!-- Cinema Video Frame -->
+          <div class="rounded-lg overflow-hidden border border-dark-outline-variant bg-dark-surface-container-lowest flex flex-col">
+            <div class="relative w-full aspect-video bg-dark-surface-container-lowest">
+              <canvas id="studio-demo-canvas" width="1280" height="720" class="w-full h-full block" aria-label="فيديو توضيحي لكيفية عمل الاستوديو"></canvas>
+            </div>
+
+            <!-- Video Player Controls & Chapter Pills -->
+            <div class="bg-dark-surface-container-low border-t border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <button id="demo-play-btn" type="button" aria-label="تشغيل أو إيقاف الفيديو" class="inline-flex items-center justify-center w-9 h-9 rounded bg-dark-primary text-dark-on-primary hover:bg-accent-gold transition-colors duration-state-change shrink-0">
+                  <span id="demo-play-icon" class="material-symbols-outlined text-lg" aria-hidden="true">pause</span>
+                </button>
+                <button id="demo-restart-btn" type="button" aria-label="إعادة الفيديو" class="inline-flex items-center justify-center w-9 h-9 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:border-dark-primary transition-colors duration-state-change shrink-0">
+                  <span class="material-symbols-outlined text-lg" aria-hidden="true">replay</span>
+                </button>
+                <input id="demo-scrubber" type="range" min="0" max="1000" value="0" aria-label="شريط تقدم الفيديو" class="w-full h-1.5 rounded-full bg-dark-surface-container-highest accent-dark-primary cursor-pointer" dir="ltr">
+                <span id="demo-timecode" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-primary tabular-nums shrink-0" dir="ltr">00:00 / 00:16</span>
+              </div>
+
+              <!-- 4 Clickable Video Chapters -->
+              <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-sm">
+                <button type="button" data-demo-chapter="0" class="demo-chapter-btn p-gutter-sm rounded bg-dark-surface-container-high border border-dark-primary text-right flex flex-col gap-gutter-xs transition-colors duration-state-change">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-primary tabular-nums">01 · 00:00</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">رفع المنتج واللوغو</span>
+                </button>
+                <button type="button" data-demo-chapter="1" class="demo-chapter-btn p-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary text-right flex flex-col gap-gutter-xs transition-colors duration-state-change">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">02 · 00:04</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">تصميم خطوات الحملة</span>
+                </button>
+                <button type="button" data-demo-chapter="2" class="demo-chapter-btn p-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary text-right flex flex-col gap-gutter-xs transition-colors duration-state-change">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">03 · 00:08</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">التفاعل والمؤثرات الحية</span>
+                </button>
+                <button type="button" data-demo-chapter="3" class="demo-chapter-btn p-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary text-right flex flex-col gap-gutter-xs transition-colors duration-state-change">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">04 · 00:12</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">إطلاق الإعلان النهائي</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3-Step Workflow & Visual Worlds -->
+      <section id="workflow" class="px-gutter-xl py-section border-b border-dark-outline-variant">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-section items-start">
+          <!-- Workflow Steps -->
+          <div class="flex flex-col gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-on-surface">من صورة ثابتة إلى إعلان حي في ثلاث خطوات</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">مسار عمل مباشر دون برامج مونتاج معقدة.</p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <div class="p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-2xl text-dark-primary shrink-0" aria-hidden="true">cloud_upload</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">أدخل صورة منتجك وبياناته</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">ارفع صورة المنتج بصيغة PNG أو JPG أو اختر من النماذج الجاهزة، وأضف الاسم والعنوان التسويقي.</p>
+                </div>
+              </div>
+
+              <div class="p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-2xl text-dark-primary shrink-0" aria-hidden="true">palette</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">اختر العالم البصري وطبقات العمق</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">خصص الإضاءة المحيطة، الهالات الضوئية، وشبكة المنظور لتناسب هوية علامتك التجارية.</p>
+                </div>
+              </div>
+
+              <div class="p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-2xl text-dark-primary shrink-0" aria-hidden="true">movie_edit</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">ركّب المشاهد وشغّل الإعلان</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">رتّب تسلسل المشاهد على الخط الزمني واضبط حركة الكاميرا والمؤثرات في الوقت الفعلي.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Visual Worlds Preview Grid -->
+          <div id="worlds" class="flex flex-col gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-on-surface">عوالم بصرية جاهزة للإطلاق</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">كل عالم يضبط الإضاءة، الجزيئات، ونغمة العرض تلقائياً.</p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <a href="../noir-motion-studio/NoirMotionStudio.html?world=noir" class="p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary transition-colors duration-state-change flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-2xl text-dark-primary" aria-hidden="true">workspace_premium</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">ذهب نوار</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">أوبسيديان داكن مع توهج ذهبي دافئ للساعات والعطور الفاخرة.</p>
+                <span data-design-text-token="label-sm" class="mt-auto pt-gutter-xs font-label text-label-sm text-dark-primary">جرّب هذا العالم ←</span>
+              </a>
+              <a href="../noir-motion-studio/NoirMotionStudio.html?world=ice" class="p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary transition-colors duration-state-change flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-2xl text-dark-tertiary" aria-hidden="true">ac_unit</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">جليد قطبي</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">بلورات جليدية متشققة وإضاءة زرقاء نقية للمنتجات المنعشة.</p>
+                <span data-design-text-token="label-sm" class="mt-auto pt-gutter-xs font-label text-label-sm text-dark-tertiary">جرّب هذا العالم ←</span>
+              </a>
+              <a href="../noir-motion-studio/NoirMotionStudio.html?world=neon" class="p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary transition-colors duration-state-change flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-2xl text-dark-tertiary" aria-hidden="true">bolt</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">نيون سايبر</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">حلقات ضوئية كهربائية مثالية للإلكترونيات والسماعات.</p>
+                <span data-design-text-token="label-sm" class="mt-auto pt-gutter-xs font-label text-label-sm text-dark-tertiary">جرّب هذا العالم ←</span>
+              </a>
+              <a href="../noir-motion-studio/NoirMotionStudio.html?world=rose" class="p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary transition-colors duration-state-change flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-2xl text-dark-primary" aria-hidden="true">local_florist</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">مخمل مرجاني</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">بتلات متحركة وظلال ناعمة لمستحضرات العناية والجمال.</p>
+                <span data-design-text-token="label-sm" class="mt-auto pt-gutter-xs font-label text-label-sm text-dark-primary">جرّب هذا العالم ←</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ad Design Pricing Section -->
+      <section id="pricing" class="px-gutter-xl py-section bg-dark-surface-container-low border-b border-dark-outline-variant">
+        <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">أسعار تصميم الإعلان</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-on-surface">باقات واضحة لتصميم إعلانك الاحترافي</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">سواء كنت تطلق منتجاً واحداً أو حملة متكاملة من عدة مشاهد، اختر الخطة المناسبة وابدأ فوراً.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Tier 1: Single Ad -->
+            <article class="h-full rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">إعلان واحد</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">باقة الإعلان السريع</h3>
+                <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+                  <span data-design-text-token="display-lg" class="font-mono text-display-lg text-dark-on-surface tabular-nums" dir="ltr">$49</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">/ إعلان</span>
+                </div>
+              </div>
+
+              <ul class="flex flex-col gap-gutter-sm text-body-sm text-dark-on-surface-variant flex-1">
+                <li class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-base text-dark-primary" aria-hidden="true">check_circle</span>
+                  <span>مشهد حركي تفاعلي واحد (1080×1350)</span>
+                </li>
+                <li class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-base text-dark-primary" aria-hidden="true">check_circle</span>
+                  <span>تصميم لوغو المنتج وإدراج الهوية</span>
+                </li>
+                <li class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-base text-dark-primary" aria-hidden="true">check_circle</span>
+                  <span>مؤثرات إضاءة وتوهج سينمائي</span>
+                </li>
+              </ul>
+
+              <a href="../noir-motion-studio/NoirMotionStudio.html?world=noir" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-label text-label-lg hover:border-dark-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">صمّم إعلانك الآن</span>
+              </a>
+            </article>
+
+            <!-- Tier 2: Full Campaign (Featured) -->
+            <article class="h-full rounded-md bg-dark-surface-container border-2 border-dark-primary p-gutter-xl flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-primary">الأكثر طلباً للحملات</span>
+                  <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-dark-surface-container-high border border-dark-primary text-dark-primary font-label text-label-sm">موصى به</span>
+                </div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">باقة الحملة المتكاملة</h3>
+                <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+                  <span data-design-text-token="display-lg" class="font-mono text-display-lg text-dark-primary tabular-nums" dir="ltr">$129</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">/ حملة</span>
+                </div>
+              </div>
+
+              <ul class="flex flex-col gap-gutter-sm text-body-sm text-dark-on-surface flex-1">
+                <li class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-base text-dark-primary" aria-hidden="true">check_circle</span>
+                  <span>حتى 5 خطوات ومشاهد مترابطة</span>
+                </li>
+                <li class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-base text-dark-primary" aria-hidden="true">check_circle</span>
+                  <span>سيناريوهات تفاعلية (جليد، نيون، بتلات)</span>
+                </li>
+                <li class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-base text-dark-primary" aria-hidden="true">check_circle</span>
+                  <span>تخصيص صور ونصوص وشعار كل خطوة</span>
+                </li>
+                <li class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-base text-dark-primary" aria-hidden="true">check_circle</span>
+                  <span>ملف مشروع مفتوح للتعديل في الاستوديو</span>
+                </li>
+              </ul>
+
+              <a href="../noir-motion-studio/NoirMotionStudio.html?world=noir" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-accent-gold transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">ابدأ حملتك الآن</span>
+              </a>
+            </article>
+
+            <!-- Tier 3: Brand Studio -->
+            <article class="h-full rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">للشركات والوكالات</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">باقة العلامات التجارية</h3>
+                <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+                  <span data-design-text-token="display-lg" class="font-mono text-display-lg text-dark-on-surface tabular-nums" dir="ltr">$299</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">/ شهرياً</span>
+                </div>
+              </div>
+
+              <ul class="flex flex-col gap-gutter-sm text-body-sm text-dark-on-surface-variant flex-1">
+                <li class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-base text-dark-primary" aria-hidden="true">check_circle</span>
+                  <span>إعلانات وحملات غير محدودة</span>
+                </li>
+                <li class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-base text-dark-primary" aria-hidden="true">check_circle</span>
+                  <span>نظام هوية بصرية ولوغو تفاعلي خاص</span>
+                </li>
+                <li class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-base text-dark-primary" aria-hidden="true">check_circle</span>
+                  <span>أولوية الدعم والتصدير الفوري</span>
+                </li>
+              </ul>
+
+              <a href="../noir-campaign-detail/NoirCampaignDetail.html" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-label text-label-lg hover:border-dark-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">استعرض نموذج الحملة</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA Section -->
+      <section class="px-gutter-xl py-section">
+        <div class="max-w-4xl mx-auto rounded-lg bg-dark-surface-container border border-dark-outline-variant p-section flex flex-col md:flex-row items-center justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-on-surface">جاهز لتجربة NOIR Studio بنفسك؟</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">انتقل مباشرة إلى مساحة العمل وابدأ بتحريك منتجك الآن.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+            <a href="../noir-campaign-detail/NoirCampaignDetail.html" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-md rounded bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-lg hover:bg-dark-surface-bright transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">معاينة حملة جاهزة</span>
+            </a>
+            <a id="landing-studio-cta-footer" href="../noir-motion-studio/NoirMotionStudio.html?world=noir" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-accent-gold transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">الدخول إلى الاستوديو</span>
+              <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_back</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark-surface-container-low border-t border-dark-outline-variant px-gutter-xl py-gutter-lg">
+      <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">NOIR Motion Studio · منصة الإعلانات الحركية التفاعلية</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant" dir="ltr">BUILT WITH NOIR ENGINE</span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const canvas = document.getElementById("hero-canvas");
+      const ctx = canvas.getContext("2d");
+
+      const WORLDS = {
+        noir: { bg0: "#0B0907", bg1: "#1D1710", accent: "#EDBF73", text: "#FFF8F0" },
+        ice:  { bg0: "#051426", bg1: "#113A5E", accent: "#8BE8FF", text: "#FFFFFF" },
+        neon: { bg0: "#0A071B", bg1: "#21124D", accent: "#00E5FF", text: "#F5FAFF" },
+        rose: { bg0: "#260B1A", bg1: "#5E1E42", accent: "#FFB1D1", text: "#FFF5FA" }
+      };
+
+      let activeWorld = "noir";
+      const pointer = { x: 0, y: 0 };
+
+      function syncStudioWorldLinks(worldKey) {
+        const target = `../noir-motion-studio/NoirMotionStudio.html?world=${worldKey}`;
+        ["landing-studio-cta-nav", "landing-studio-cta-hero", "landing-studio-cta-footer"].forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.setAttribute("href", target);
+        });
+      }
+
+      document.querySelectorAll(".hero-world-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeWorld = btn.dataset.heroWorld;
+          syncStudioWorldLinks(activeWorld);
+          document.querySelectorAll(".hero-world-btn").forEach((b) => {
+            const on = b === btn;
+            b.classList.toggle("bg-dark-surface-container-high", on);
+            b.classList.toggle("border-dark-primary", on);
+            b.classList.toggle("text-dark-primary", on);
+            b.classList.toggle("bg-dark-surface-container", !on);
+            b.classList.toggle("border-dark-outline-variant", !on);
+            b.classList.toggle("text-dark-on-surface-variant", !on);
+          });
+        });
+      });
+
+      canvas.addEventListener("mousemove", (e) => {
+        const rect = canvas.getBoundingClientRect();
+        pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+        pointer.y = ((e.clientY - rect.top) / rect.height) * 2 - 1;
+      });
+      canvas.addEventListener("mouseleave", () => {
+        pointer.x = 0;
+        pointer.y = 0;
+      });
+
+      function hexA(hex, a) {
+        return hex + Math.max(0, Math.min(255, Math.round(a * 255))).toString(16).padStart(2, "0");
+      }
+
+      function render(now) {
+        const w = WORLDS[activeWorld];
+        const g = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
+        g.addColorStop(0, w.bg0);
+        g.addColorStop(0.55, w.bg1);
+        g.addColorStop(1, w.bg0);
+        ctx.fillStyle = g;
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        // Volumetric orb
+        const ox = 450 + Math.sin(now * 0.0006) * 180 + pointer.x * 55;
+        const oy = 460 + Math.cos(now * 0.0005) * 150 + pointer.y * 55;
+        const orb = ctx.createRadialGradient(ox, oy, 0, ox, oy, 360);
+        orb.addColorStop(0, hexA(w.accent, 0.35));
+        orb.addColorStop(1, hexA(w.accent, 0));
+        ctx.fillStyle = orb;
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        // Pedestal rings
+        ctx.save();
+        ctx.strokeStyle = hexA(w.accent, 0.5);
+        ctx.lineWidth = 3;
+        for (let r = 0; r < 3; r++) {
+          const rad = 140 + r * 55 + Math.sin(now * 0.002 + r) * 8;
+          ctx.beginPath();
+          ctx.ellipse(450 + pointer.x * 12, 740 + pointer.y * 8, rad, rad * 0.25, 0, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+        ctx.restore();
+
+        // Floating Chrono Watch
+        const py = 500 + Math.sin(now * 0.0022) * 14 + pointer.y * 16;
+        const px = 450 + pointer.x * 24;
+        ctx.save();
+        ctx.translate(px, py);
+        ctx.rotate(pointer.x * 0.12);
+        ctx.shadowColor = hexA(w.accent, 0.5);
+        ctx.shadowBlur = 35;
+        ctx.fillStyle = "#1B1713";
+        ctx.beginPath(); ctx.roundRect(-52, -190, 104, 380, 22); ctx.fill();
+        ctx.fillStyle = w.accent;
+        ctx.beginPath(); ctx.arc(0, 0, 118, 0, Math.PI * 2); ctx.fill();
+        ctx.shadowBlur = 0;
+        ctx.fillStyle = "#0F0D0B";
+        ctx.beginPath(); ctx.arc(0, 0, 100, 0, Math.PI * 2); ctx.fill();
+        ctx.strokeStyle = "#FFFFFF"; ctx.lineWidth = 6; ctx.lineCap = "round";
+        ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(-34, -46); ctx.stroke();
+        ctx.strokeStyle = w.accent; ctx.lineWidth = 4;
+        ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(54, -22); ctx.stroke();
+        ctx.restore();
+
+        // Title
+        ctx.fillStyle = w.text;
+        ctx.textAlign = "center";
+        ctx.font = "bold 56px Cairo";
+        ctx.fillText("CHRONO X", 450, 130);
+        ctx.font = "bold 24px Cairo";
+        ctx.fillStyle = w.accent;
+        ctx.fillText("NOIR MOTION STUDIO", 450, 945);
+
+        requestAnimationFrame(render);
+      }
+      requestAnimationFrame(render);
+
+      // Studio Walkthrough Video Player (16s, 4 Chapters)
+      const demoCanvas = document.getElementById("studio-demo-canvas");
+      if (demoCanvas) {
+        const dctx = demoCanvas.getContext("2d");
+        const DEMO_DURATION = 16.0;
+        let demoElapsed = 0;
+        let demoPlaying = true;
+        let demoLast = null;
+
+        const CHAPTERS = [
+          { title: "01 · رفع المنتج وبناء الهوية واللوغو", sub: "اسحب شعارك التفاعلي وحدد ألوان العلامة", accent: "#8ED5FF", bg: "#0A1219" },
+          { title: "02 · تصميم خطوات الحملة والخط الزمني", sub: "خصّص العنوان، النص، والصورة لكل مشهد", accent: "#38BDF8", bg: "#0B1622" },
+          { title: "03 · التفاعل الحي والمؤثرات السينمائية", sub: "تتبع الماوس، تحطيم الجليد، وشحن البوابة", accent: "#00E5FF", bg: "#0E0D24" },
+          { title: "04 · الإعلان النهائي جاهز للإطلاق", sub: "دقة 1080×1350 بمعدل 60 إطار/ثانية", accent: "#EDBF73", bg: "#14100B" }
+        ];
+
+        const playBtn = document.getElementById("demo-play-btn");
+        const playIcon = document.getElementById("demo-play-icon");
+        const restartBtn = document.getElementById("demo-restart-btn");
+        const scrubber = document.getElementById("demo-scrubber");
+        const timecode = document.getElementById("demo-timecode");
+        const chapterBtns = document.querySelectorAll(".demo-chapter-btn");
+
+        playBtn.addEventListener("click", () => {
+          demoPlaying = !demoPlaying;
+          playIcon.textContent = demoPlaying ? "pause" : "play_arrow";
+        });
+        restartBtn.addEventListener("click", () => {
+          demoElapsed = 0;
+          demoPlaying = true;
+          playIcon.textContent = "pause";
+        });
+        scrubber.addEventListener("input", (e) => {
+          demoElapsed = (Number(e.target.value) / 1000) * DEMO_DURATION;
+        });
+        chapterBtns.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const idx = Number(btn.dataset.demoChapter);
+            demoElapsed = idx * 4.0 + 0.05;
+            demoPlaying = true;
+            playIcon.textContent = "pause";
+          });
+        });
+
+        function renderDemo(now) {
+          const dt = demoLast === null ? 0 : Math.min(0.1, (now - demoLast) / 1000);
+          demoLast = now;
+          if (demoPlaying) {
+            demoElapsed = (demoElapsed + dt) % DEMO_DURATION;
+          }
+
+          const chIdx = Math.min(3, Math.floor(demoElapsed / 4.0));
+          const chP = (demoElapsed % 4.0) / 4.0;
+          const ch = CHAPTERS[chIdx];
+
+          // Update UI controls
+          scrubber.value = Math.round((demoElapsed / DEMO_DURATION) * 1000);
+          timecode.textContent = `00:${Math.floor(demoElapsed).toString().padStart(2, "0")} / 00:16`;
+          chapterBtns.forEach((b, i) => {
+            const on = i === chIdx;
+            b.classList.toggle("bg-dark-surface-container-high", on);
+            b.classList.toggle("border-dark-primary", on);
+            b.classList.toggle("bg-dark-surface-container", !on);
+            b.classList.toggle("border-dark-outline-variant", !on);
+          });
+
+          // Draw Cinema Frame Background
+          const g = dctx.createLinearGradient(0, 0, 1280, 720);
+          g.addColorStop(0, "#0A0F12");
+          g.addColorStop(1, ch.bg);
+          dctx.fillStyle = g;
+          dctx.fillRect(0, 0, 1280, 720);
+
+          // Miniature Studio Shell inside Video
+          dctx.strokeStyle = "#3E484F";
+          dctx.lineWidth = 2;
+          dctx.fillStyle = "#171C20";
+          dctx.beginPath(); dctx.roundRect(48, 36, 1184, 590, 16); dctx.fill(); dctx.stroke();
+
+          // Top miniature bar
+          dctx.fillStyle = "#1B2024";
+          dctx.fillRect(50, 38, 1180, 48);
+          dctx.fillStyle = ch.accent;
+          dctx.beginPath(); dctx.roundRect(1140, 48, 28, 28, 6); dctx.fill();
+          dctx.fillStyle = "#DEE3E8";
+          dctx.font = "bold 16px Cairo";
+          dctx.textAlign = "right";
+          dctx.fillText("NOIR STUDIO · LIVE WORKFLOW", 1126, 68);
+
+          // Right Inspector Panel inside Demo
+          dctx.fillStyle = "#1B2024";
+          dctx.fillRect(880, 86, 350, 538);
+          dctx.strokeStyle = "#3E484F";
+          dctx.beginPath(); dctx.moveTo(880, 86); dctx.lineTo(880, 624); dctx.stroke();
+
+          // Inspector active highlight rows
+          for (let r = 0; r < 4; r++) {
+            const activeRow = r === chIdx;
+            dctx.fillStyle = activeRow ? hexA(ch.accent, 0.16) : "#252B2E";
+            dctx.strokeStyle = activeRow ? ch.accent : "#3E484F";
+            dctx.lineWidth = activeRow ? 2 : 1;
+            dctx.beginPath(); dctx.roundRect(904, 112 + r * 92, 302, 72, 10); dctx.fill(); dctx.stroke();
+            dctx.fillStyle = activeRow ? ch.accent : "#BDC8D1";
+            dctx.font = "bold 16px Cairo";
+            dctx.textAlign = "right";
+            dctx.fillText(CHAPTERS[r].title, 1188, 146 + r * 92);
+            dctx.fillStyle = "#87929A";
+            dctx.font = "13px Cairo";
+            dctx.fillText(CHAPTERS[r].sub, 1188, 170 + r * 92);
+          }
+
+          // Center Stage Preview inside Demo
+          dctx.fillStyle = "#0A0F12";
+          dctx.beginPath(); dctx.roundRect(260, 106, 420, 440, 14); dctx.fill();
+          dctx.strokeStyle = hexA(ch.accent, 0.5);
+          dctx.lineWidth = 2;
+          dctx.stroke();
+
+          // Stage Glow
+          const sg = dctx.createRadialGradient(470, 326, 0, 470, 326, 210);
+          sg.addColorStop(0, hexA(ch.accent, 0.35));
+          sg.addColorStop(1, hexA(ch.accent, 0));
+          dctx.fillStyle = sg;
+          dctx.fillRect(260, 106, 420, 440);
+
+          // Chapter-specific Visuals inside Stage
+          if (chIdx === 0) {
+            // Logo & Product Drop
+            const drop = Math.min(1, chP * 1.8);
+            const logoY = 148 + (1 - drop) * -35;
+            dctx.strokeStyle = ch.accent;
+            dctx.lineWidth = 3;
+            dctx.beginPath();
+            for (let i = 0; i < 6; i++) {
+              const a = (i * Math.PI) / 3 - Math.PI / 6;
+              const hx = 470 + Math.cos(a) * 24;
+              const hy = logoY + Math.sin(a) * 24;
+              i === 0 ? dctx.moveTo(hx, hy) : dctx.lineTo(hx, hy);
+            }
+            dctx.closePath();
+            dctx.stroke();
+            dctx.fillStyle = "#FFFFFF";
+            dctx.font = "bold 15px Cairo";
+            dctx.textAlign = "center";
+            dctx.fillText("NX", 470, logoY + 5);
+          } else if (chIdx === 2) {
+            // Neon / Ice Portal Rings
+            dctx.save();
+            dctx.strokeStyle = ch.accent;
+            dctx.lineWidth = 4;
+            dctx.beginPath();
+            dctx.ellipse(470, 326, 130 + Math.sin(now * 0.006) * 18, 95, now * 0.001, 0, Math.PI * 2);
+            dctx.stroke();
+            dctx.restore();
+          } else if (chIdx === 3) {
+            // Final Launch Badge
+            dctx.fillStyle = ch.accent;
+            dctx.beginPath(); dctx.roundRect(390, 488, 160, 32, 16); dctx.fill();
+            dctx.fillStyle = "#00354A";
+            dctx.font = "bold 14px Cairo";
+            dctx.textAlign = "center";
+            dctx.fillText("جاهز للنشر · 60 FPS", 470, 509);
+          }
+
+          // Product Watch Icon in Stage
+          dctx.save();
+          dctx.translate(470, 330 + Math.sin(now * 0.003) * 8);
+          dctx.rotate(chIdx === 2 ? Math.sin(now * 0.004) * 0.16 : 0);
+          dctx.fillStyle = "#1B2024";
+          dctx.beginPath(); dctx.roundRect(-24, -95, 48, 190, 12); dctx.fill();
+          dctx.fillStyle = ch.accent;
+          dctx.beginPath(); dctx.arc(0, 0, 56, 0, Math.PI * 2); dctx.fill();
+          dctx.fillStyle = "#0A0F12";
+          dctx.beginPath(); dctx.arc(0, 0, 46, 0, Math.PI * 2); dctx.fill();
+          dctx.strokeStyle = "#FFFFFF"; dctx.lineWidth = 3;
+          dctx.beginPath(); dctx.moveTo(0, 0); dctx.lineTo(-16, -22); dctx.stroke();
+          dctx.strokeStyle = ch.accent; dctx.lineWidth = 2;
+          dctx.beginPath(); dctx.moveTo(0, 0); dctx.lineTo(24, -10); dctx.stroke();
+          dctx.restore();
+
+          // Miniature Timeline Strip
+          dctx.fillStyle = "#1B2024";
+          dctx.fillRect(72, 562, 784, 48);
+          for (let c = 0; c < 3; c++) {
+            const activeClip = chIdx === 1 ? (Math.floor(chP * 3) === c) : (c === 0);
+            dctx.fillStyle = activeClip ? hexA(ch.accent, 0.28) : "#252B2E";
+            dctx.strokeStyle = activeClip ? ch.accent : "#3E484F";
+            dctx.lineWidth = 1.5;
+            dctx.beginPath(); dctx.roundRect(88 + c * 252, 570, 236, 32, 6); dctx.fill(); dctx.stroke();
+          }
+
+          // Animated Pointer Cursor
+          const curX = 470 + Math.cos(now * 0.002) * 140;
+          const curY = 320 + Math.sin(now * 0.0025) * 90;
+          dctx.fillStyle = "#FFFFFF";
+          dctx.beginPath();
+          dctx.moveTo(curX, curY);
+          dctx.lineTo(curX + 14, curY + 10);
+          dctx.lineTo(curX + 5, curY + 16);
+          dctx.closePath();
+          dctx.fill();
+
+          // Bottom Caption Bar
+          dctx.fillStyle = "rgba(10, 15, 18, 0.85)";
+          dctx.fillRect(48, 642, 1184, 52);
+          dctx.fillStyle = ch.accent;
+          dctx.font = "bold 20px Cairo";
+          dctx.textAlign = "right";
+          dctx.fillText(ch.title, 1210, 675);
+          dctx.fillStyle = "#BDC8D1";
+          dctx.font = "16px Cairo";
+          dctx.textAlign = "left";
+          dctx.fillText(ch.sub, 70, 675);
+
+          requestAnimationFrame(renderDemo);
+        }
+        requestAnimationFrame(renderDemo);
+      }
+    })();
+  </script>
+
+
+</body></html>

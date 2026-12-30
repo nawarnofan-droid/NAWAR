@@ -1,0 +1,215 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --noir-bg: #0f1418;
+  --noir-surface-lowest: #0a0f12;
+  --noir-surface-low: #171c20;
+  --noir-surface: #1b2024;
+  --noir-surface-high: #252b2e;
+  --noir-surface-highest: #303539;
+  --noir-surface-bright: #343a3e;
+  --noir-primary: #8ed5ff;
+  --noir-on-primary: #00354a;
+  --noir-accent-gold: #38bdf8;
+  --noir-secondary: #a4cce6;
+  --noir-tertiary: #ffc176;
+  --noir-error: #ffb4ab;
+  --noir-on-surface: #dee3e8;
+  --noir-on-variant: #bdc8d1;
+  --noir-outline: #87929a;
+  --noir-outline-variant: #3e484f;
+}
+
+[data-studio-theme="noir"] {
+  --noir-bg: #16130e;
+  --noir-surface-lowest: #110e09;
+  --noir-surface-low: #1f1b16;
+  --noir-surface: #231f1a;
+  --noir-surface-high: #2e2924;
+  --noir-surface-highest: #39342e;
+  --noir-surface-bright: #3d3832;
+  --noir-primary: #edbf73;
+  --noir-on-primary: #422c00;
+  --noir-accent-gold: #f5cd88;
+  --noir-secondary: #dcc39f;
+  --noir-on-surface: #eae1d8;
+  --noir-on-variant: #d2c5b3;
+  --noir-outline-variant: #4e4538;
+}
+
+[data-studio-theme="emerald"] {
+  --noir-bg: #0b1512;
+  --noir-surface-lowest: #070f0c;
+  --noir-surface-low: #111f1a;
+  --noir-surface: #162620;
+  --noir-surface-high: #1e312a;
+  --noir-surface-highest: #273d35;
+  --noir-surface-bright: #2f483e;
+  --noir-primary: #6ee7b7;
+  --noir-on-primary: #003826;
+  --noir-accent-gold: #8ef0c8;
+  --noir-secondary: #a7f3d0;
+  --noir-on-surface: #dceae4;
+  --noir-on-variant: #b3ccc2;
+  --noir-outline-variant: #314b41;
+}
+
+[data-studio-theme="rose"] {
+  --noir-bg: #1a0f15;
+  --noir-surface-lowest: #120a0e;
+  --noir-surface-low: #24151d;
+  --noir-surface: #2b1923;
+  --noir-surface-high: #37212d;
+  --noir-surface-highest: #432937;
+  --noir-surface-bright: #4c303f;
+  --noir-primary: #fda4af;
+  --noir-on-primary: #4c0519;
+  --noir-accent-gold: #fecdd3;
+  --noir-secondary: #fbcfe8;
+  --noir-on-surface: #f3e4ea;
+  --noir-on-variant: #d7bac6;
+  --noir-outline-variant: #573748;
+}
+
+@theme inline {
+  --color-accent-gold: var(--noir-accent-gold);
+  --color-success: #4ade80;
+  --color-warning: #fbbf24;
+
+  --color-dark-primary: var(--noir-primary);
+  --color-dark-on-primary: var(--noir-on-primary);
+  --color-dark-primary-container: #38bdf8;
+  --color-dark-on-primary-container: #004965;
+  --color-dark-secondary: var(--noir-secondary);
+  --color-dark-on-secondary: #023449;
+  --color-dark-secondary-container: #214b61;
+  --color-dark-on-secondary-container: #92bad4;
+  --color-dark-tertiary: var(--noir-tertiary);
+  --color-dark-on-tertiary: #472a00;
+  --color-dark-tertiary-container: #f1a02b;
+  --color-dark-on-tertiary-container: #613b00;
+  --color-dark-error: var(--noir-error);
+  --color-dark-on-error: #690005;
+  --color-dark-background: var(--noir-bg);
+  --color-dark-on-background: var(--noir-on-surface);
+  --color-dark-surface: var(--noir-bg);
+  --color-dark-surface-dim: var(--noir-bg);
+  --color-dark-surface-bright: var(--noir-surface-bright);
+  --color-dark-surface-container-lowest: var(--noir-surface-lowest);
+  --color-dark-surface-container-low: var(--noir-surface-low);
+  --color-dark-surface-container: var(--noir-surface);
+  --color-dark-surface-container-high: var(--noir-surface-high);
+  --color-dark-surface-container-highest: var(--noir-surface-highest);
+  --color-dark-on-surface: var(--noir-on-surface);
+  --color-dark-surface-variant: var(--noir-outline-variant);
+  --color-dark-on-surface-variant: var(--noir-on-variant);
+  --color-dark-outline: var(--noir-outline);
+  --color-dark-outline-variant: var(--noir-outline-variant);
+
+  --radius-sm: 6px;
+  --radius-DEFAULT: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 20px;
+
+  --font-display: "Cairo", sans-serif;
+  --font-headline: "Cairo", sans-serif;
+  --font-title: "Cairo", sans-serif;
+  --font-body: "Instrument Sans", "Cairo", sans-serif;
+  --font-label: "Cairo", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  --text-display-lg: 2.5rem;
+  --text-display-lg--line-height: 3rem;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 1.75rem;
+  --text-display-lg-mobile--line-height: 2.25rem;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-headline-lg: 1.5rem;
+  --text-headline-lg--line-height: 2rem;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 1.125rem;
+  --text-headline-md--line-height: 1.625rem;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-md: 0.9375rem;
+  --text-title-md--line-height: 1.375rem;
+  --text-title-md--font-weight: 600;
+
+  --text-body-md: 0.875rem;
+  --text-body-md--line-height: 1.25rem;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 0.75rem;
+  --text-body-sm--line-height: 1.125rem;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 0.8125rem;
+  --text-label-lg--line-height: 1.125rem;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 1rem;
+  --text-label-sm--font-weight: 600;
+
+  --text-mono-sm: 0.75rem;
+  --text-mono-sm--line-height: 1rem;
+  --text-mono-sm--font-weight: 500;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.studio-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.studio-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb {
+  background: var(--noir-surface-highest);
+  border-radius: 9999px;
+}
+
+/* Native select and checkbox styling matching dark studio tokens */
+input[type="range"].noir-range {
+  accent-color: var(--noir-primary);
+}
+
+input[type="checkbox"].noir-check {
+  accent-color: var(--noir-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
